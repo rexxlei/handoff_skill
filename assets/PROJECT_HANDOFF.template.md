@@ -1,0 +1,55 @@
+# 项目交接文档
+
+## 1. 交接元信息
+
+- 生成时间：{{GENERATED_AT}}
+- 项目路径：{{PROJECT_ROOT}}
+- 当前分支：{{BRANCH}}
+- HEAD：{{HEAD}}
+- 工作树摘要：{{WORKTREE_SUMMARY}}
+
+## 2. 当前任务
+
+{{CURRENT_TASK_AND_SCOPE}}
+
+## 3. 最终目标
+
+{{FINAL_GOAL_AND_ACCEPTANCE}}
+
+## 4. 当前阶段
+
+### 已完成
+
+{{COMPLETED}}
+
+### 进行中
+
+{{IN_PROGRESS}}
+
+### 未开始
+
+{{NOT_STARTED}}
+
+## 5. 已验证事实
+
+{{VERIFIED_FACTS_WITH_EVIDENCE}}
+
+## 6. 当前阻塞
+
+{{BLOCKERS_EVIDENCE_CAUSE_AND_EXIT_CONDITION}}
+
+## 7. 下一步计划
+
+{{ORDERED_STEPS_COMMANDS_AND_PASS_CRITERIA}}
+
+## 8. 修改与运行状态
+
+{{FILES_CONTAINERS_NODES_CONTROLLERS_AND_HARDWARE}}
+
+## 9. 绝对不要再踩的坑
+
+{{PITFALLS_SYMPTOMS_AND_CORRECT_ACTIONS}}
+
+## 10. 未验证事项与风险
+
+{{UNVERIFIED_INFERENCES_DYNAMIC_STATE_AND_RISKS}}
